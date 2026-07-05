@@ -1,0 +1,78 @@
+# Dotenv
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Node / NestJS
+node_modules/
+dist/
+build/
+.temp
+.tmp
+pids
+*.pid
+*.pid.lock
+*.seed
+report.[0-9]*.[0-9]*.[0-9]*.json
+/generated/prisma
+
+# Flutter / Dart
+.dart_tool/
+.pub-cache/
+.pub/
+.flutter-plugins-dependencies
+**/doc/api/
+**/ios/Flutter/.last_build_id
+
+# Logs
+logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Test coverage
+/coverage
+/.nyc_output
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+.idea/
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+*.iml
+*.ipr
+*.iws
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Temp
+*.swp
+*.swo
+*~
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# Android / iOS / Desktop
+android/app/debug
+android/app/profile
+android/app/release
+*.hprof
+*.dSYM.zip
+*.dSYM
